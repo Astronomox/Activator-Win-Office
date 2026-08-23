@@ -1,8 +1,8 @@
-run activateWin to activate windows.
-
-
-
 This folder contains a KMS activation script. Whoever handed it to you probably said "just run it, it activates Windows." Read this first.
+
+##Activation
+
+To Activate this patch run activateWin to activate windows. But read what comes next 
 
 ## What it does to your machine
 
